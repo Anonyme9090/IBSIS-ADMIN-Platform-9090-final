@@ -601,8 +601,8 @@ Viewer:
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/Anonyme9090/IBSIS-ADMIN-DASHBOARD9090.git
-cd IBSIS-ADMIN-DASHBOARD
+git clone https://github.com/Anonyme9090/IBSIS-ADMIN-Platform-9090-final.git
+
 ```
 
 ### Step 2: Install MongoDB
